@@ -13,16 +13,9 @@
   src: url(fonts/font-1.ttf) format('truetype');
 }
 @font-face {
-  font-family: 'Gaegu';
+  font-family: 'Portfolio Hand';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url(fonts/gaegu-0.ttf) format('truetype');
-}
-@font-face {
-  font-family: 'Gaegu';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url(fonts/gaegu-1.ttf) format('truetype');
+  src: url(fonts/portfolio-hand.woff2) format('woff2');
 }
