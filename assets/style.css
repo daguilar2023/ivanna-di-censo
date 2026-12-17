@@ -149,3 +149,35 @@
   .event-campaign { gap: 34px; }
   .event-campaign > div { max-width: 400px; width: 100%; }
 }
+
+/* Process notes use the site's body type even when the artwork scales. */
+.process-look h3,
+.look-notes {
+  font: inherit;
+}
+.look-notes {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0;
+}
+.look-notes li + li { margin-top: 5px; }
+
+@media (min-width: 900px) {
+  .look-board { position: relative; }
+  .look-notes { margin: 0; }
+  .look-notes li {
+    position: absolute;
+    top: var(--note-top);
+    left: var(--note-left);
+    width: var(--note-width);
+    margin: 0;
+    pointer-events: none;
+  }
+  .look-notes li + li { margin: 0; }
+  .look-board-one li:nth-child(1) { --note-top: 47%; --note-left: 31.7%; --note-width: 17%; }
+  .look-board-one li:nth-child(2) { --note-top: 21.3%; --note-left: 76.6%; --note-width: 18%; }
+  .look-board-one li:nth-child(3) { --note-top: 70.9%; --note-left: 41.6%; --note-width: 15.5%; }
+  .look-board-two li:nth-child(1) { --note-top: 42.2%; --note-left: 48.3%; --note-width: 15.5%; }
+  .look-board-two li:nth-child(2) { --note-top: 39.6%; --note-left: 78.3%; --note-width: 16%; }
+  .look-board-two li:nth-child(3) { --note-top: 80.2%; --note-left: 77.3%; --note-width: 17%; }
+}
